@@ -1,0 +1,4 @@
+1- create virtual enviornment "python -m venv [folder Name].
+2- enter virtual enviornment ".\folder Name\Scripts\activate "
+3- install google-gen ai "pip install google-genai"
+4- install streamlit "pip install streamlit"
